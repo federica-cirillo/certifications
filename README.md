@@ -4,7 +4,18 @@ A collection of my professional certifications and training completions
 
 ## 📄 Certificates
 <details>
-<summary><strong>Root Cause Analysis (RCA) and Corrective Action and Preventive Action (CAPA), Quality Management Tool</strong></summary>
+<summary><strong>Lifelong Professional Skills – IBM SkillsBuild</strong></summary>
+
+- **File:** `LifelongProfessionalSkills_Badge.pdf`
+- **Course:** Lifelong Professional Skills (self-paced training)
+- **Result:** 100% completed
+- **Issuer:** IBM SkillsBuild
+- **Date:** December 13, 2026
+
+</details>
+
+<details>
+<summary><strong>Root Cause Analysis (RCA) and Corrective Action and Preventive Action (CAPA), Quality Management Tool – UNIDO</strong></summary>
 
 - **File:** `RCA_and_CAPA-UNIDO_Certificate_of_Completion_693.pdf`
 - **Course:** Root Cause Analysis (RCA) and Corrective Action and Preventive Action (CAPA), Quality Management Tool (self-paced training)
@@ -15,7 +26,7 @@ A collection of my professional certifications and training completions
 </details>
 
 <details>
-<summary><strong>ISO 14971:2019 – Risk Management Medical Devices</strong></summary>
+<summary><strong>ISO 14971:2019 Risk Management Medical Devices – SkillMed</strong></summary>
 
 - **File:** `SkillMed-Certificate-SM-14971.pdf`
 - **Course:** ISO 14971:2019 – Risk Management Medical Devices
@@ -26,7 +37,7 @@ A collection of my professional certifications and training completions
 </details>
 
 <details>
-<summary><strong>ISO 13485:2016 – Quality Management System for Medical Devices</strong></summary>
+<summary><strong>ISO 13485:2016 Quality Management System for Medical Devices – SkillMed</strong></summary>
 
 - **File:** `SkillMed-Certificate-SM-13485.pdf`
 - **Course:** ISO 13485:2016 – Quality Management System for Medical Devices
